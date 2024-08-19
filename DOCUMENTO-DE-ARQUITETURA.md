@@ -24,3 +24,12 @@ retirar a posse das chaves | cadastrar a posse das chaves.
 transferir a posse das chaves |transferir aposse das chaves para outra pessoa.
 autorizar a posse das chaves |autorizar a solicitação da posse das chaves  .
 mantar a chave|criar,alterar ou deletar chaves .
+
+#3. Visão logica
+## 3.1 Classes
+
+
+## 3.2 Colaboração entre Classes
+* O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
+
+### 3.2.1 Cartão CRC
