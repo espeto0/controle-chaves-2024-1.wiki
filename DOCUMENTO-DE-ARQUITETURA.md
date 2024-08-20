@@ -27,6 +27,7 @@ mantar a chave|criar,alterar ou deletar chaves .
 
 #3. Visão logica
 ## 3.1 Classes
+![chaves drawio](https://github.com/user-attachments/assets/4b5be7dc-c875-45e8-b22b-bcf213ec4b86)
 
 
 ## 3.2 Colaboração entre Classes
