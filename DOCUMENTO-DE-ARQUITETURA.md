@@ -34,3 +34,6 @@ mantar a chave|criar,alterar ou deletar chaves .
 * O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
 
 ### 3.2.1 Cartão CRC
+![Captura de tela de 2024-08-20 16-12-13](https://github.com/user-attachments/assets/556edc79-e581-4ef3-b62e-8c4f04e827d7)
+
+
