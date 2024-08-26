@@ -39,6 +39,13 @@ mantar a chave|criar,alterar ou deletar chaves .
 ### 3.2.2 Lógica das Responsabilidades
 **class**: posse
 
-**Responsabilidade**: cadastrar() - cadastrar  a posse de uma chave para um usuário. 
-
-
+**Responsabilidade**: cadastrar( ) - cadastrar  a posse de uma chave para um usuário. 
+- Verificar se o usuário(matrícula) existe.
+- Criar objeto usuário.
+- Verificar se o chave(codígo) existe.
+- Criar objeto chave.
+- Verificar se a chave  está disponivel.
+- Verificar se o usuário autorização.
+- Add data de entregada da chave.
+- Mudar a chave para indisponivel.
+ 
