@@ -36,4 +36,9 @@ mantar a chave|criar,alterar ou deletar chaves .
 ### 3.2.1 Cartão CRC
 ![Captura de tela de 2024-08-20 16-12-13](https://github.com/user-attachments/assets/556edc79-e581-4ef3-b62e-8c4f04e827d7)
 
+### 3.2.2 Lógica das Responsabilidades
+**class**: posse
+
+**Responsabilidade**: cadastrar() - cadastrar  a posse de uma chave para um usuário. 
+
 
