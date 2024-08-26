@@ -48,4 +48,10 @@ mantar a chave|criar,alterar ou deletar chaves .
 - Verificar se o usuário autorização.
 - Add data de entregada da chave.
 - Mudar a chave para indisponivel.
+
+**Responsabilidade**: Devolver( ) - Retirar  a posse de uma chave para um usuário.
+- Verificar se a chave existe.
+- Cadastrar a data de devolução.
+- Mudar chave para disponivel.
+ 
  
