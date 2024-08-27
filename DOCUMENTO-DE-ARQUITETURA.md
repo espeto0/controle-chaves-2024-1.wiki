@@ -66,6 +66,13 @@ mantar a chave|criar,alterar ou deletar chaves .
 - Retornar as posses que estão em aberto. 
 
 **Responsabilidade**: notificacão( ) - Gerar notificações para todos os usuários que não devolveram as chaves.
-- 
+- Verifique se a data de devolução das chaves já passou. Se sim, esses usuários devem ser  na notificados.
+- Manter um registro das notificações enviadas, incluindo a data e hora do envio.
+- Monitorar as respostas e atualizar os status das chaves devolvidas. 
 
 **Responsabilidade**: transferir( ) -transferir aposse de uma chave para outro usuário.
+- Confirmar a identidade do usuário atual e do novo usuário para garantir que a transferência está sendo feita para a pessoa correta.
+- Solicitar o telefone do novo usuário para entrar em contato.
+
+
+
