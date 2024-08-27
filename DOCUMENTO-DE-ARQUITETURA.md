@@ -39,19 +39,32 @@ mantar a chave|criar,alterar ou deletar chaves .
 ### 3.2.2 Lógica das Responsabilidades
 **class**: posse
 
-**Responsabilidade**: cadastrar( ) - cadastrar  a posse de uma chave para um usuário. 
+**Responsabilidade**: cadastrar( ) - Cadastrar  a posse de uma chave para um usuário. 
 - Verificar se o usuário(matrícula) existe.
 - Criar objeto usuário.
 - Verificar se o chave(codígo) existe.
 - Criar objeto chave.
 - Verificar se a chave  está disponivel.
 - Verificar se o usuário autorização.
+- Validar usuário com senha. 
 - Add data de entregada da chave.
 - Mudar a chave para indisponivel.
 
-**Responsabilidade**: Devolver( ) - Retirar  a posse de uma chave para um usuário.
-- Verificar se a chave existe.
-- Cadastrar a data de devolução.
-- Mudar chave para disponivel.
+**Responsabilidade**: devolver( ) - Retirar  a posse de uma chave para um usuário.
+- Verificar se a chave(código) existe.
+- Add data de devolução da chave.
+- Mudar chave para disponível.
  
- 
+**Responsabilidade**: pesquisar( ) - Pesquisar a posse de uma chave.
+- Se uma chave for informada, Verificar se a chave existe.
+- Exibir os dados do usuário que está com a chave.
+- Caso contrário, se um usuário for informado, verificar se o usuário existe. 
+- Exibir os dados da chave que está na posse do usuário.
+
+**Responsabilidade**: emAberto( ) - Listar todas as chaves não devolvidas.
+
+
+**Responsabilidade**: notificacão( ) - Gerar notificações para todos os usuários que não devolveram as chaves.
+
+
+**Responsabilidade**: transferir( ) -transferir aposse de uma chave para .
