@@ -62,9 +62,10 @@ mantar a chave|criar,alterar ou deletar chaves .
 - Exibir os dados da chave que está na posse do usuário.
 
 **Responsabilidade**: emAberto( ) - Listar todas as chaves não devolvidas.
-
+- Filtrar as posses que não tem data de devolução registradas.
+- Retornar as posses que estão em aberto. 
 
 **Responsabilidade**: notificacão( ) - Gerar notificações para todos os usuários que não devolveram as chaves.
+- 
 
-
-**Responsabilidade**: transferir( ) -transferir aposse de uma chave para .
+**Responsabilidade**: transferir( ) -transferir aposse de uma chave para outro usuário.
